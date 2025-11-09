@@ -1,0 +1,81 @@
+.navbar {
+  background-color: #FFFBFB59;
+  height: 50px;
+  width: 1, 920px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#logo {
+  height: 25px;
+  margin: 20px;
+
+}
+
+body {
+  background-image: url("./assets/BG.png");
+  background-repeat: repeat;
+  background-size: auto;
+  background-color: #FDD0C1;
+
+
+}
+
+#cam {
+  height: 250px;
+  margin: 40px 0 0 35px;
+}
+
+.grid-contain {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+#highlight {
+  font-family: Halant;
+  font-weight: 400;
+  font-size: 20px;
+  margin-left: 130px;
+  margin-bottom: 5px;
+}
+
+#sub-high {
+  font-family: Instrument Sans;
+  font-weight: 400;
+  line-height: 2px;
+  margin-left: 130px;
+
+}
+
+#group {
+  margin-bottom: 20px;
+  height: 250px;
+  width: 450px;
+}
+
+#footer {
+  height: 300px;
+  margin: 121px 0 0px 110px;
+}
+
+/* #rec1{
+  margin-top: -5000px;
+  height: 200px;
+} */
+#rec1 {
+  position: absolute;
+  top: 170px;
+  left: 296px;
+  height: 150px;
+  width: 40px;
+
+}
+
+#rec2 {
+  position: absolute;
+  top: 170px;
+  left: 680px;
+  height: 150px;
+  width: 40px;
+}

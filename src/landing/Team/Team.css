@@ -1,0 +1,54 @@
+.navbar {
+    background-color: #FFFBFB59;
+    height: 50px;
+    width: 1, 920px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#logo {
+    height: 25px;
+    margin: 20px;
+
+}
+
+body {
+    background-image: url("./assets/BG.png");
+    background-repeat: repeat;
+    background-size: auto;
+    background-color: #FDD0C1;
+
+    overflow: hidden;
+}
+
+#group2 {
+    margin: 0.1px 0 0 100px;
+}
+
+#group1 {
+    margin: -150px 0px 0px 440px;
+}
+
+#gate {
+    margin: -80px 20px 0px 0;
+}
+
+#line1 {
+    font-family: Halant;
+    font-weight: 400;
+    font-size: 25px;
+    color: #252729;
+    margin: -120px 0 0px 400px;
+
+}
+
+#viewBtn {
+    margin: 20px 0 0 550px;
+    background-color: #F15D2B;
+    color: white;
+    border-radius: 20px;
+    border: 1px solid #F15D2B;
+    height: 35px;
+    padding: 10px;
+}

@@ -1,0 +1,154 @@
+.navbar {
+  background-color: #FFFBFB59;
+  height: 50px;
+  width: 1, 920px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#logo {
+  height: 25px;
+  margin: 20px;
+
+}
+
+body {
+  background-image: url("./assets/BG.png");
+  background-repeat: repeat;
+  background-size: auto;
+  background-color: #FDD0C1;
+
+
+}
+
+#footer-right {
+  width: 300px;
+
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 250px;
+  opacity: 0.9;
+  z-index: 0;
+}
+
+#footer-left {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 250px;
+  opacity: 0.9;
+  z-index: 0;
+
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: -30px;
+}
+
+#content {
+  width: 300px;
+  font-family: Instrument Sans;
+  font-weight: 400;
+  margin: 110px 0 0px 100px;
+}
+
+#head {
+  font-family: Halant;
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 0.1px;
+}
+
+#sub-head {
+  font-family: Instrument Sans;
+  font-weight: 400;
+
+
+}
+
+.input {
+  height: 19px;
+  width: 400px;
+  border-color: 1px solid #EAEAEA;
+}
+
+#submit {
+  background-color: #F15D2B;
+  border-radius: 24px;
+  height: 30px;
+  width: 100px;
+  border-color: #F15D2B;
+  color: white;
+  margin-left: 150px;
+
+
+
+}
+
+#submit:disabled {
+
+  background-color: #F15D2B;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.details {
+  color: #F15D2B;
+  font-family: Halant;
+  font-weight: 700;
+  text-decoration: none;
+
+}
+
+#mail {
+  margin-left: 30px;
+}
+
+.popUp {
+  position: fixed;
+  top: 120px;
+  left: 300px;
+  width: 400px;
+  height: 200px;
+  background-color: white;
+
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.popUp h1 {
+  font-family: Halant;
+  padding-left: 35px;
+  margin-top: 50px;
+
+}
+
+.popUp button {
+  padding: 10px 20px;
+  margin-left: 150px;
+  width: 100px;
+  border: none;
+  border-radius: 5px;
+  background-color: #F15D2B;
+  color: white;
+  cursor: pointer;
+}
+
+.overlay {
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
